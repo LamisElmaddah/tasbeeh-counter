@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Lateef&family=Montserrat:wght@700&family=Poppins:wght@400;600&display=swap');
+body{
+    background-image: url(images/one.jpg);
+    background-size: cover;
+    color: #332918;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+#increment-btn{
+    background-color: #efdfc0;
+    border:1px solid #D4AF37;
+    border-radius: 25px;
+    font-weight: bold;
+    padding: 7px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    color: #433411;
+    width: 300px;        
+    padding: 15px 35px;    
+    margin: 5px auto 50px auto;
+}
+.zikr-corner{
+    display: flex;
+    flex-direction: column;
+}
+.btn{
+    color: #433411;
+    background-color: #efdfc0;
+    border:1px solid #D4AF37;
+    border-radius: 25px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    width: 300px;        
+    padding: 15px 35px;    
+    margin: 5px auto;
+}
+h1{
+    color: #332918 ;
+    font-size: 32px;
+    margin-top: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+}
+#count-el {
+    font-size: 70px;
+    margin: 10px 0;
+    font-weight: bold;
+}
